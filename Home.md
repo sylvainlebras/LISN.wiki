@@ -1,0 +1,21 @@
+# Enabling EMC measurement
+
+## What is a LISN ?
+The Line impedance stabilisation network is a "special low-pass filter", a tool to power your electronic equipment while assessing EMC compliance.
+It provides a reproductible test setup and a known impedance in both common and differential mode.
+It enables you to start your own EMC investigation like you would do in an EMC test lab.
+
+## What are the specifications
+
+Specifications are flexible, you can turn it into a : 
+CISPR25 150kHz - 30 MHz Line impedance stabilization network
+CISPR25 150kHz - 30 MHz Line impedance stabilization network
+CISPR25 150kHz - 108 MHz Artificial Mains network
+
+## Can I get one printed circuit board ?
+
+If you are a
+
+
+
+
