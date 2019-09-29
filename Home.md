@@ -7,13 +7,13 @@ It enables you to start your own EMC investigation like you would do in an EMC t
 
 ![LISN picture](https://raw.githubusercontent.com/sylvainlebras/LISN/master/Lisn-RevA-Medium.JPG)
 
-## What are the specifications
+## Specifications and Usage
 
 Specifications are flexible, By assembling variants you can turn it into a : <p>
 CISPR25 150kHz - 30 MHz Line impedance stabilization network<p>
 
 For AC mesaurements the rated voltage is 230 Vrms, but to avoid leakage current this LISN must be used with an insulation transformer.
-Rated current is 9 Amps.
+![Line impédance stabilisation network AC power connection](https://raw.githubusercontent.com/sylvainlebras/LISN/master/pictures/LISN-Power-connection.png)
 
 For DC measurement the Voltage limit is 250 Volts, 
 Rated current is 9 Amps.
