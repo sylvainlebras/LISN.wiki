@@ -11,12 +11,22 @@ It enables you to start your own EMC investigation like you would do in an EMC t
 
 Specifications are flexible, By assembling variants you can turn it into a : <p>
 CISPR25 150kHz - 30 MHz Line impedance stabilization network<p>
-CISPR25 150kHz - 30 MHz Line impedance stabilization network<p>
-CISPR25 150kHz - 108 MHz Artificial Mains network<p>
 
-## Can I get a printed circuit board ?
+For AC mesaurements the rated voltage is 230 Vrms, but to avoid leakage current this LISN must be used with an insulation transformer.
+Rated current is 9 Amps.
 
-If you are a
+For DC measurement the Voltage limit is 250 Volts, 
+Rated current is 9 Amps.
+
+## Usage of the board
+
+**Measurements past 60 VDC and 48 VAC are dangerous and may require a specific training in your country**
+
+Always terminate the unsused channel with 50 Ohms termination resistor.
+Always use transient limiter to protect you device
+
+
+
 
 
 
