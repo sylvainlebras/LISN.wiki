@@ -23,8 +23,8 @@ For AC mesurements the rated voltage is 230 Vrms, but to avoid leakage current t
 ![Line impédance stabilisation network AC power connection](https://raw.githubusercontent.com/sylvainlebras/LISN/master/pictures/LISN-Power-connection.png)
 
 
-Always terminate the unsused channel with 50 Ohms termination resistor.
-Always use transient limiter to protect you device
+Always terminate the unsused channel with 50 Ohms termination resistor.<p>
+Always use transient limiter to protect you measurement device<p>
 
 
 
